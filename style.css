@@ -1,0 +1,159 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background-color: hsl(30, 54%, 90%);
+}
+
+h1,h2,h3{
+    font-family: 'Young Serif',serif;
+}
+
+
+.container{
+    background-color: white;
+    width: 50vw;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 5vw auto;
+    border-radius: 1vw;
+    gap:1vw;
+
+}
+
+.container img{
+    width: 45vw;
+    height: auto;
+    border-radius: 1vw;
+    margin: 2vw auto;
+}
+
+.header h1{
+   font-family: 'Young Serif', serif;
+   color:hsl(24, 5%, 18%);
+   margin-left: 2vw;
+   margin-top:-1vw;
+   font-weight: 400;
+}
+
+.header p{
+    font-family: 'Outfit', sans-serif;
+    color:hsl(30, 10%, 34%);
+    font-size: 1.11vw;
+    margin-left:2vw;
+}
+
+.p-time{
+    background-color:hsl(330, 100%, 98%);
+    margin:2vw auto;
+    width:45vw;
+    height: auto;
+    margin-top: 0 ;
+    margin-bottom:0;
+}
+.p-time h3 {
+    font-family: 'outfit', sans-serif;
+    color:hsl(332, 51%, 32%);
+    margin-left:2vw;
+
+
+}
+.p-time ul{
+    font-family: 'outfit' ,sans-serif;
+    color:hsl(30, 10%, 34%);
+    font-size: 1.11vw;
+}
+
+.p-time span{
+    font-weight:600;
+}
+
+.ingredients ,.instructions , .nutrition{
+    width: 45vw;
+    height: auto;
+    margin: 2vw auto;
+    margin-top:0;
+}
+
+.ingredients h2 , .instructions h2 ,.nutrition h2{
+    font-weight: 300;
+    color:hsl(14, 45%, 36%);
+}
+
+.ingredients ul{
+    font-family: 'Outfit', sans-serif;
+    color:hsl(30, 10%, 34%);
+    font-size: 1.1vw;
+    line-height: 2;
+}
+
+hr{
+    background-color: hsl(30, 18%, 87%);
+    border:none;
+    height:0.05vw;
+    margin-top:2vw;
+    margin-bottom:0;
+
+}
+
+.instructions , .nutrition{
+    margin-top: -3vw;
+}
+
+.instructions ol{
+    font-family: 'Outfit', sans-serif;
+    color:hsl(30, 10%, 34%);
+    font-size: 1.1vw;
+    line-height: 2;
+}
+
+.instructions ol span{
+    font-weight: 600;
+}
+
+.nutrition p{
+    font-family: 'Outfit', sans-serif;
+    color:hsl(30, 10%, 34%);
+    font-size: 1.1vw;
+}
+
+.table{
+    width:45vw;
+    border-collapse: collapse;
+    margin-top:2vw;
+}
+
+.table tr{
+    border-bottom: 1px solid hsl(30, 18%, 87%);
+}
+
+.table td{
+    font-family: 'Outfit', sans-serif;
+    color:hsl(30, 10%, 34%);
+    font-size: 1.1vw;
+    padding: 1vw 0;
+}
+
+.table td:first-child{
+    font-weight: 600;
+}
+
+.table td:last-child{
+    font-weight: 700;
+    color:hsl(14, 45%, 36%);
+    border-bottom: none;
+}
+
+.table tr:last-child {
+    border-bottom: none;
+}
+
+.foot{
+    font-family: 'Outfit', sans-serif;
+    font-size: 1vw;
+    text-align: center;
+}
